@@ -55,5 +55,6 @@ const regex_array = [
 	"стриптиз", "стрипбар", "стрип-бар", "strip club", "strip bar", "strip-club", "strip-bar",
 	"таня кусь", "ШО ТУТ ПРОИСХОДИТ", "funt_odessa", "funt_blog", "ДУШНИЛА",
 	"superstas", "Супер Стас", "Humor_Rzhach", "funt_odessa",
-	"Фризяяя"
+	"Фризяяя",
+	"GTA 5", "GTA 6", "Theft", "GTA V", "Burglar"
 ];

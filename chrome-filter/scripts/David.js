@@ -56,5 +56,6 @@ const regex_array = [
 	"таня кусь", "ШО ТУТ ПРОИСХОДИТ", "funt_odessa", "funt_blog", "ДУШНИЛА",
 	"superstas", "Супер Стас", "Humor_Rzhach", "funt_odessa",
 	"Фризяяя",
-	"GTA [0-9IVXivx]", "Theft", "Burglar"
+	"GTA [0-9IVXivx]", "Theft", "Burglar",
+	"Дочь нардеп", "Квартал 95"
 ];
